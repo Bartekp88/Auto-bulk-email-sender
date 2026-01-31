@@ -1,0 +1,8 @@
+{
+    "sender_email": "example@gmail.com",
+    "sender_password": "",
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "emails_file": "emails.txt",
+    "delay_between_emails": 2
+}
